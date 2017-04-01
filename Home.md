@@ -22,7 +22,11 @@ Login to MySQL
 
 Create the user and grant access to our new database
 
-`GRANT SELECT, INSERT, UPDATE, DELETE ON services.* TO 'services'@'localhost' IDENTIFIED BY 'services_password'; GRANT SELECT, INSERT, UPDATE, DELETE ON services.* TO 'services'@'localhost.localdomain' IDENTIFIED BY 'services_password'; FLUSH PRIVILEGES;`
+```
+GRANT SELECT, INSERT, UPDATE, DELETE ON services.* TO 'services'@'localhost' IDENTIFIED BY 'services_password';
+GRANT SELECT, INSERT, UPDATE, DELETE ON services.* TO 'services'@'localhost.localdomain' IDENTIFIED BY 'services_password';
+FLUSH PRIVILEGES;
+```
 
 Check if your Java version is correct by running
 
@@ -30,7 +34,11 @@ Check if your Java version is correct by running
 
 The output should be similar to
 
-`java version "1.6.0_12" Java(TM) SE Runtime Environment (build 1.6.0_12-b04) Java HotSpot(TM) Client VM (build 11.2-b01, mixed mode, sharing)`
+```
+java version "1.6.0_12"
+Java(TM) SE Runtime Environment (build 1.6.0_12-b04)
+Java HotSpot(TM) Client VM (build 11.2-b01, mixed mode, sharing)
+```
 
 Create a user for the services
 
@@ -54,12 +62,18 @@ Install the included MySQL Database skeleton
 
 Create your own account
 
-`chmod u+x createaccount ./createaccount`
+```
+chmod u+x createaccount
+./createaccount
+```
 
 All you need to do now is setup the bots (edit borknet_services/bot.conf and every .conf file in the borknet_services/core/modules/* directories) and add a Connect and Uworld block to your snircd config.
 
 Finally start the services with
 
-`chmod u+x services ./services`
+```
+chmod u+x services
+./services
+```
 
 Good luck!
